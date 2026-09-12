@@ -1,0 +1,18 @@
+{
+  "name": "uranai-automation",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Threads集客 → 公式LINEで無料鑑定 → 有料鑑定 までを自動化するワーカー（外部依存パッケージなし / Node 20+）",
+  "engines": {
+    "node": ">=20.10"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "post": "node --env-file-if-exists=.env scripts/post-now.js",
+    "replies": "node --env-file-if-exists=.env scripts/watch-replies.js",
+    "report": "node --env-file-if-exists=.env scripts/daily-report.js",
+    "simulate": "node --env-file-if-exists=.env scripts/simulate.js",
+    "test": "node --test test/*.test.js"
+  }
+}

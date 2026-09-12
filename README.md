@@ -5,6 +5,16 @@ Claude(claude.ai)のプレビュー機能で作成したプロトタイプを、
 Viteプロジェクトとして書き出したものです。開発者の方はこのまま `npm install &&
 npm run dev` で動作確認できます。
 
+## このリポジトリに入っているもの
+
+| ディレクトリ | 中身 |
+| --- | --- |
+| ルート（`src/`, `index.html`） | 基礎工程管理アプリ（React + Vite） |
+| [`automation/`](automation/README.md) | 鑑定自動化ワーカー（Threads投稿 → 公式LINEで無料鑑定 → Stripe入金で有料鑑定、報告はDiscord） |
+
+以下は基礎工程管理アプリの説明です。自動化ワーカーについては
+[`automation/README.md`](automation/README.md) を参照してください。
+
 ## セットアップ
 
 ```bash
